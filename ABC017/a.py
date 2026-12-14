@@ -1,0 +1,7 @@
+a, b = map(int,input().split())
+c, d = map(int,input().split())
+e, f = map(int,input().split())
+A = a * (b/10)
+C = c * (d/10)
+E = e * (f/10)
+print(int(A+C+E))
